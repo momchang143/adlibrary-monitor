@@ -1,0 +1,25 @@
+{
+  "client": "KKOKDAM_B2B_KR",
+  "note": "기존 카페 대상 차메뉴 납품/도매. 입점 상담은 Channel Talk.",
+  "country": "KR",
+
+  "apify_actor": "curious_coder~facebook-ads-library-scraper",
+  "max_ads_per_query": 200,
+  "winner_days": 14,
+  "new_window_days": 7,
+
+  "_comment_targets": "page_id가 정확하다(노이즈 없음). 아직 모르면 keyword로 두면 됨. 커피창고 page_id는 테스트로 확인됨.",
+  "competitors": [
+    {"name": "커피창고", "page_id": "763798203762114"},
+    {"name": "우즈커피", "keyword": "우즈커피"},
+    {"name": "타바론", "keyword": "타바론"},
+    {"name": "스윗딜라이트", "keyword": "스윗딜라이트"}
+  ],
+
+  "self": [
+    {"name": "꽃을담다", "keyword": "꽃을담다"},
+    {"name": "알디프", "keyword": "알디프"}
+  ],
+
+  "slack_channel": ""
+}
